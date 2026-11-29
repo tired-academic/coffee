@@ -1,4 +1,4 @@
-//! Java-like LCG Randomization
+//! Java-like LCG Randomization.
 //! 
 //! Since Minecraft relies on the Java utility known as `java.util.Random`,
 //! this project needed a way to consistently apply its flavour of random
